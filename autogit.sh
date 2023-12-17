@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+git rm -r --cached .
 git add .
 echo -e "\nEnter Git Commit Msg: "
 read CM_MSG

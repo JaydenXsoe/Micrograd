@@ -1,4 +1,4 @@
-Lib/*
-Include/*
+lib/*
 share/*
-Scripts/*
+bin/*
+include/*
